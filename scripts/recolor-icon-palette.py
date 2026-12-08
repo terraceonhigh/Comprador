@@ -20,7 +20,8 @@ def hls_vec(h,s,l):
     return np.stack([r+m,g+m,b+m],-1)
 # site palette (docs/site/style.css, --base-h:21)
 H=21
-PAL={'dot':(H,.50,.76),'text_brown':(H,.32,.28),'accent':(H-11,.64,.44)}
+# ring/vine/leaf use the site's --link teal (hsl(192,34%,36%)); fill is --dot
+PAL={'dot':(H,.50,.76),'text_brown':(H,.32,.28),'accent':(H+171,.34,.36)}
 def run(out,pal=PAL):
     im=np.array(Image.open(SRC).convert('RGBA')); a=im[...,3]; rgb=im[...,:3]/255.
     h,s,l=tohsl(rgb)
