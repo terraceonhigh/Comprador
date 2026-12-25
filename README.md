@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/icon-palette.png" alt="Comprador's icon: a butterfly on a vine" width="128">
+  <img src="images/icon-github.png" alt="Comprador's icon: a butterfly on a vine" width="128">
 </p>
 
 <h1 align="center">Comprador</h1>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="images/demo-light-multi.png" alt="Two Android phones open side by side in Finder, each listed in the sidebar with its own eject button" width="720">
+  <img src="images/demo-github.png" alt="Two Android phones open side by side in Finder, each listed in the sidebar with its own eject button" width="720">
 </p>
 
 Plug in your phone and it shows up in Finder like any other drive. Drag files on
