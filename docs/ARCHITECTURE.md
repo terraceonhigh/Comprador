@@ -255,3 +255,18 @@ Finder → NFSv4 READDIR → Galatea → mtpDir.VirtualReadDir()
   → ObjectMap.ListChildren(path)
   → READDIR reply (entries reported via DirectoryEntryReporter)
 ```
+
+## Why not...
+
+**ADB?** Requires enabling Developer Options (Settings → About → tap Build
+Number 7 times). Too much friction for non-technical users.
+
+**macFUSE?** Requires a kernel extension, which means disabling SIP or
+navigating Gatekeeper. Not acceptable for a consumer app.
+
+**Android File Transfer?** Google quietly orphaned it — removed the
+download link in early 2024, and that page now serves a Windows-only
+app. It's unmaintained and breaks on Apple Silicon / recent macOS.
+
+**File Provider API?** Designed for cloud storage. MTP's stateful,
+session-locked protocol doesn't map well to File Provider's pull-based model.
